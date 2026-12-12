@@ -33,30 +33,32 @@
 - Loco-Manipulation
 - Sim-to-Real Transfer
 
+
 ### 🚀 Selected Projects
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <h4>Whole-Body Motion Tracking</h4>
+      <h3>Whole-Body Motion Tracking</h3>
       <img src="./assets/motion_tracking.gif" width="100%" />
     </td>
     <td width="50%" align="center" valign="top">
-      <h4>Perceptive Humanoid Locomotion</h4>
+      <h3>Perceptive Locomotion</h3>
       <img src="./assets/perceptive_locomotion.gif" width="100%" />
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <h4>Perceptive Motion Tracking</h4>
+      <h3>Perceptive Motion Tracking</h3>
       <img src="./assets/perceptive_tracking.gif" width="100%" />
     </td>
     <td width="50%" align="center" valign="top">
-      <h4>Perceptive Humanoid Parkour</h4>
+      <h3>Perceptive Parkour</h3>
       <img src="./assets/perceptive_parkour.gif" width="100%" />
     </td>
   </tr>
 </table>
+
 
 
 
