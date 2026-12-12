@@ -33,34 +33,36 @@
 - Loco-Manipulation
 - Sim-to-Real Transfer
 
+
 ### 🚀 Selected Projects
 
 <table>
   <tr>
-    <td width="50%" align="center">
+    <td width="50%" align="center" valign="top">
       <h3>Whole-Body Motion Tracking</h3>
-      <p>Learning-based general motion tracking for humanoid robots.</p>
-      <p><i>Demo coming soon</i></p>
+      <img src="./assets/motion_tracking.gif" width="100%" alt="Whole-Body Motion Tracking Demo" />
+      <p>General-purpose humanoid motion tracking.</p>
     </td>
-    <td width="50%" align="center">
-      <h3>Perceptive Humanoid Parkour</h3>
-      <p>Terrain-aware locomotion and agile obstacle traversal.</p>
-      <p><i>Demo coming soon</i></p>
+    <td width="50%" align="center" valign="top">
+      <h3>Perceptive Humanoid Locomotion</h3>
+      <img src="./assets/perceptive_locomotion.gif" width="100%" alt="Perceptive Humanoid Locomotion Demo" />
+      <p>Terrain-aware adaptive humanoid locomotion.</p>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center">
-      <h3>Whole-Body Teleoperation</h3>
-      <p>Real-time human-to-humanoid motion control.</p>
-      <p><i>Demo coming soon</i></p>
+    <td width="50%" align="center" valign="top">
+      <h3>Perceptive Motion Tracking</h3>
+      <img src="./assets/perceptive_tracking.gif" width="100%" alt="Perceptive Motion Tracking Demo" />
+      <p>Environment-aware whole-body motion tracking.</p>
     </td>
-    <td width="50%" align="center">
-      <h3>Loco-Manipulation</h3>
-      <p>Learning unified locomotion and manipulation.</p>
-      <p><i>Demo coming soon</i></p>
+    <td width="50%" align="center" valign="top">
+      <h3>Perceptive Humanoid Parkour</h3>
+      <img src="./assets/perceptive_parkour.gif" width="100%" alt="Perceptive Humanoid Parkour Demo" />
+      <p>Agile locomotion across challenging terrains.</p>
     </td>
   </tr>
 </table>
+
 
 ### 🛠️ Simulation & Learning Frameworks
 
