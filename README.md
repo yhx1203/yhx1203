@@ -41,24 +41,20 @@
     <td width="50%" align="center" valign="top">
       <h3>Whole-Body Motion Tracking</h3>
       <img src="./assets/motion_tracking.gif" width="100%" alt="Whole-Body Motion Tracking Demo" />
-      <p>General-purpose humanoid motion tracking.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <h3>Perceptive Humanoid Locomotion</h3>
       <img src="./assets/perceptive_locomotion.gif" width="100%" alt="Perceptive Humanoid Locomotion Demo" />
-      <p>Terrain-aware adaptive humanoid locomotion.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <h3>Perceptive Motion Tracking</h3>
       <img src="./assets/perceptive_tracking.gif" width="100%" alt="Perceptive Motion Tracking Demo" />
-      <p>Environment-aware whole-body motion tracking.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <h3>Perceptive Humanoid Parkour</h3>
       <img src="./assets/perceptive_parkour.gif" width="100%" alt="Perceptive Humanoid Parkour Demo" />
-      <p>Agile locomotion across challenging terrains.</p>
     </td>
   </tr>
 </table>
