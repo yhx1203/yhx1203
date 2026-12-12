@@ -3,16 +3,18 @@
 
 <p align="center">
   <a href="https://github.com/yhx1203">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=3686F7&center=true&vCenter=true&width=650&lines=Humanoid+Robot+Control;Reinforcement+Learning;Perceptive+Locomotion;Whole-Body+Motion+Tracking;Embodied+AI" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3686F7&center=true&vCenter=true&width=650&lines=Humanoid+Robot+Control;Reinforcement+Learning;Perceptive+Locomotion;Whole-Body+Motion+Tracking;Embodied+AI" />
   </a>
 </p>
 
-<h3 align="center">
-  Robotics · Reinforcement Learning · Embodied AI
-</h3>
+<p align="center">
+  <i>Building robots that can move, perceive, and interact with the world.</i>
+</p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/yhx1203?style=flat-square&logo=github&label=Total%20Stars&color=E5A93D" />
+  <img src="https://img.shields.io/github/stars/yhx1203?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=24292F&color=24292F" />
+  <img src="https://img.shields.io/badge/HUMANOID-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ROBOTICS-0D9488?style=for-the-badge" />
 </p>
 
 ---
