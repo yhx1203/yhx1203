@@ -25,6 +25,8 @@
 - 🔬 Working on whole-body motion tracking, perceptive locomotion, and sim-to-real transfer.
 - 🌱 Exploring loco-manipulation and foundation models for robot control.
 
+---
+
 ### 🔬 Research Interests
 
 - Whole-Body Motion Tracking
@@ -33,6 +35,7 @@
 - Loco-Manipulation
 - Sim-to-Real Transfer
 
+---
 
 ### 🚀 Selected Projects
 
@@ -59,8 +62,7 @@
   </tr>
 </table>
 
-
-
+---
 
 ### 🛠️ Simulation & Learning Frameworks
 
@@ -69,5 +71,32 @@
   <img src="https://img.shields.io/badge/Isaac_Lab-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
   <img src="https://img.shields.io/badge/MuJoCo-4285F4?style=for-the-badge" />
 </p>
+
+
+---
+
+### 📫 Connect with Me
+
+<p align="left">
+  <a href="mailto:yhx1203@outlook.com">
+    <img src="https://img.shields.io/badge/Email-yhx1203%40outlook.com-0078D4?style=flat&logo=maildotru&logoColor=white" />
+  </a>
+  <a href="https://github.com/yhx1203">
+    <img src="https://img.shields.io/badge/GitHub-yhx1203-24292F?style=flat&logo=github&logoColor=white" />
+  </a>
+  <a href="./assets/xiaohongshu.jpg">
+    <img src="https://img.shields.io/badge/REDnote-比奇堡暴徒-FF2442?style=flat&logo=xiaohongshu&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Always open to discussions and collaborations in robotics.</i>
+</p>
+
+
+
+
+
+
 
 
