@@ -70,6 +70,4 @@
   <img src="https://img.shields.io/badge/MuJoCo-4285F4?style=for-the-badge" />
 </p>
 
----
-
 
