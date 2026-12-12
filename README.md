@@ -60,10 +60,6 @@
   </tr>
 </table>
 
-### 📚 Awesome Lists
-
-- Awesome Perceptive Humanoid Locomotion
-
 ### 🛠️ Simulation & Learning Frameworks
 
 <p align="left">
