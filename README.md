@@ -72,6 +72,4 @@
 
 ---
 
-<p align="center">
-  <i>Building robots that can move, perceive, and interact with the world.</i>
-</p>
+
