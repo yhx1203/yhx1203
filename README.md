@@ -1,16 +1,40 @@
-## Hi there 👋
 
-<!--
-**yhx1203/yhx1203** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm yhx1203 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+Robotics | Reinforcement Learning | Embodied AI
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👨‍💻 About Me
+
+- 🤖 Interested in learning-based humanoid robot control.
+- 🔬 Exploring reinforcement learning and whole-body control for humanoid robots.
+- 🌱 Currently exploring humanoid loco-manipulation and foundation models for robot control.
+
+### 🔬 Research Interests
+
+- Whole-Body Motion Tracking
+- Perceptive Locomotion & Parkour
+- Whole-Body Teleoperation
+- Loco-Manipulation
+- Sim-to-Real Transfer
+
+### 🛠️ Simulation & Learning Frameworks
+
+- MJLab
+- NVIDIA Isaac Lab
+- MuJoCo
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yhx1203&show_icons=true&theme=transparent&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  Building robots that can move, perceive, and interact with the world.
+</p>
