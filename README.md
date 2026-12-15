@@ -60,6 +60,16 @@
       <img src="./assets/perceptive_parkour.gif" width="100%" />
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>Recovery Mimic</h3>
+      <img src="./assets/recovery_mimic.gif" width="100%" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>Recovery Locomotion</h3>
+      <img src="./assets/recovery_locomotion.gif" width="100%" />
+    </td>
+  </tr>
 </table>
 
 ---
